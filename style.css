@@ -1,0 +1,38 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 100dvh;
+
+    gap: 50px;
+}
+.Title {
+    position: absolute;
+    top: 0;
+    font-size: 4rem;
+}
+.Time {
+    opacity: 0;
+}
+.Time,
+.Popup {
+    font-size: 3rem;
+}
+.button {
+    font-size: 4rem;
+    border-radius: 1rem;
+    transition: transform .1s ease;
+    padding: 30px;
+}
+.button:hover {
+    transform: scale(1.05);
+}
+.button:active {
+    transform: scale(.95);
+}
